@@ -48,7 +48,7 @@ Once you've done that, cd to angular2-seed, and run the following command to ins
 sudo npm install
 ```
 
-Now we need to install some typing dependencies. These dependencies can be found in typings.json. Particularly, core-js allows typing to be compatible with ecmascript5. Run the following to install them, and you should see the libraries listed as global.
+Now we need to install some typing dependencies. These dependencies can be found in the project's typings.json file. Particularly, core-js allows typing to be compatible with ecmascript5. Run the following to install them, and you should see the libraries listed as global.
 
 ```
 sudo npm run typings install
