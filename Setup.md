@@ -1,4 +1,4 @@
-This setup guide is for installing an IDE for developing angular 2 applications and configuring a quickstart project in preparation for the tech talk lab.
+This setup guide is for installing an IDE for developing angular 2 applications and configuring a quickstart project in preparation for the tech talk lab. The setup will take about 15 minutes.
 
 **Install Node.js**
 
