@@ -1,3 +1,5 @@
+This setup guide is for installing an IDE for developing angular 2 applications and configuring a quickstart project in preparation for the tech talk lab.
+
 **Install Node.js**
 
 We will be using using npm (Node Package Manager) to install Angular 2 and other dependencies. It is included with node.js.
