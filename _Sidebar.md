@@ -1,2 +1,3 @@
 1. [[Setup]]
-2. [[Components]]
+2. [[Getting Started]]
+3. [[Components]]
