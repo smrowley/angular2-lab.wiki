@@ -26,4 +26,9 @@ Go ahead and change the title in the h1 tag and save your changes. If you go to 
 
 **Making A Movie DB App**
 
-It's time to make something useful with our app.
+It's time to make something useful with our app. Let's add some fields to our component to store details about a movie:
+
+```typescript
+name: string;
+year: number;
+```
