@@ -20,7 +20,7 @@ Next, look at the following snippet of code:
 export class AppComponent { }
 ```
 
-This is how we create a class in TS, and we are also using the @Component annotation that we imported on line 1. You'll see two attributes of the component: selector and template. Selector is what we name the component to use within HTML. If you look at index.html, you'll see a <my-app> tag in the body. Angular 2 replaces this with the component markup. This markup is defined with the template attribute.
+This is how we create a class in TS, and we are also using the @Component annotation that we imported on line 1. You'll see two attributes of the component: selector and template. Selector is what we name the component to use within HTML. If you look at index.html, you'll see a <my-app> tag in the body. Angular 2 replaces this with the component markup. The component markup is defined with the template attribute.
 
 Go ahead and change the title in the h1 tag and save your changes. If you go to your browser, you'll notice the changes have taken affect.
 
