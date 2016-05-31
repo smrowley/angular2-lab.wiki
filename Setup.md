@@ -32,6 +32,11 @@ This package is used to compile typescript into javascript.
 Download and install Atom, an open source editor from GitHub:<br/>
 https://atom.io/
 
+Once installed, run the following command to install the atom-typescript plugin:
+```
+sudo apm install atom-typescript
+```
+
 Alternatively, you can install Visual Studio Code, which is an open source editor from Microsoft:
 http://code.visualstudio.com/
 
