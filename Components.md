@@ -1,6 +1,7 @@
 With Angular 2, we create web apps using components. Components most easily created with TS classes that are annotated with meta data to describe the component behavior. Components can build on top of other components to create more complex ones. The entire angular app is actually a component. The benefit of components is they are modular and reusable. As Angular 2 grows, expect to see libraries of nifty components to use in your application.
 
 **Defining A Component**
+
 Go to ``app/app.component.ts`` in your IDE to see our main component. You will notice the following import statement in the first line:
 
 ```typescript
