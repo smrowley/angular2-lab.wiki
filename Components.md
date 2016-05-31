@@ -25,4 +25,5 @@ This is how we create a class in TS, and we are also using the @Component annota
 Go ahead and change the title in the h1 tag and save your changes. If you go to your browser, you'll notice the changes have taken affect.
 
 **Making A Movie DB App**
+
 It's time to make something useful with our app.
