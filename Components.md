@@ -22,13 +22,45 @@ export class AppComponent { }
 
 This is how we create a class in TS, and we are also using the @Component annotation that we imported on line 1. You'll see two attributes of the component: selector and template. Selector is what we name the component to use within HTML. If you look at index.html, you'll see a <my-app> tag in the body. Angular 2 replaces this with the component markup. The component markup is defined with the template attribute.
 
-Go ahead and change the title in the h1 tag and save your changes. If you go to your browser, you'll notice the changes have taken affect.
-
 **Making A Movie DB App**
 
-It's time to make something useful with our app. Let's add some fields to our component to store details about a movie:
+It's time to make something useful with our app. Go ahead and change the title in the h1 tag, and save your changes. If you go to your browser, you'll notice the changes have taken affect. We can also add multi line templates with the back tick:
 
 ```typescript
-name: string;
-year: number;
+template: `<h1>Movie Database</h1>
+  <h3>I love popcorn</h3>`
+```
+
+Let's add a new model object to store details about a movie. We'll create a new file in app/model called ``movie.ts``, and populate it with the following TS code to create a new Movie class.
+
+```typescript
+export class Movie {
+  id: number;
+  name: string;
+  year: number;
+}
+```
+
+You can see that we have three fields defined that each have a type. Now let's use the new Movie class. Go back to ``app.component.js``, and let's add a field to the component class to store an instance of Movie:
+
+```typescript
+movie: Movie;
+```
+
+Once you hit save, you'll probably notice a compilation error. Specifically that it doesn't recognize the type Movie. We can import the class with an import statement that specifies the path (omitting the .ts).
+
+```typescript
+import {Movie} from './model/movie';
+```
+
+Now, we'll want to initialize the movie object, so let's create a constructor in the app component to do it.
+
+```typescript
+constructor() {
+    this.movie = {
+      id: 1,
+      name: 'The Martian',
+      year: 2015
+    };
+  }
 ```
