@@ -13,3 +13,9 @@ https://angular.io/docs/ts/latest/guide/cheatsheet.html
 
 A useful style guide for appropriate patterns when developing with Angular 2.<br/>
 https://angular.io/docs/ts/latest/guide/style-guide.html
+
+<br/><br/>
+**Bootstrap**
+
+A quick guide to Bootstrap components.<br/>
+http://getbootstrap.com/components/
