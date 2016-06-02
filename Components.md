@@ -99,9 +99,8 @@ Now, we want a field in the component to reference our array. We can define it w
 public movies = MOVIES;
 ```
 
-<div style="background-color: #F5E187">Note: You'll notice the ``public`` access modifier for movies. You can also use ``private``, and ``protected``. I tested using the ``private`` modifier, and it still seems to be accessible by the template. I'm not sure if this is by design, or a bug.</div>
+> Note: You'll notice the ``public`` access modifier for movies. You can also use ``private``, and ``protected``. I tested using the ``private`` modifier, and it still seems to be accessible by the template. I'm not sure if this is by design, or a bug.
 
-Let's also remove the ``movie:Movie`` variable, and it's assignment in the constructor.
 
 Now that we have our movies object array, let's go to the ``movies.html`` template. We'll need a way to iterate through the movies and create and ``<li>`` element for each one. This can be done with the ``nfFor`` attribute. Add the following attribute to the ``<li>`` element:
 
@@ -111,4 +110,4 @@ Now that we have our movies object array, let's go to the ``movies.html`` templa
 
 The ``ngFor`` attribute is an Angular directive that will iterate over an array or list, and create an element for each instance. The ``*``, asterisk leading the attribute tells Angular that you want to include all children of the defined element as part of a master template to replicate.
 
-You'll see the value passed to ``ngFor`` is basically a for each loop. ``let`` is a reserved keyword in ES6 and TypeScript that is similar to ``var``. The main difference is that ``var`` has a global scope, even if it is defined within a loop. We only want to use the movie variable in our loop, so we use ``let`` instead.
+You'll see the value passed to ``ngFor`` is basically a for each loop. ``let`` is a reserved keyword in ES6 and TypeScript that is similar to ``var``. The main difference is that ``var`` has a global scope, even if it is defined within a loop. We only want to use the movie variable in our loop, so we use ``let`` instead. You'll also notice that the local variable is named the same as the movie variable in the component. The movie variable defined in the for loop takes precedence.
