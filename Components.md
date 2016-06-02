@@ -30,7 +30,7 @@ It's time to make something useful with our app. Go ahead and change the title i
 template: `<h1>Movie Database</h1>
   <h3>I love popcorn</h3>`
 ```
-
+<br/>
 **Object Oriented Approach**
 
 Let's add a new model object to store details about a movie. We'll create a new file in app/model called ``movie.ts``, and populate it with the following TS code to create a new Movie class.
@@ -72,6 +72,8 @@ constructor() {
     };
   }
 ```
+<br/><br/>
+**Templates and Styling**
 
 To display our movie, we could add markup to the component's template attribute, but it would be cleaner to include a separate template file. I provided one for you: ``templates/movie.html``. Inspect this file, and you will see simple html markup. However, you may notice a couple sets of double curly brackets with the properties from our component. These work like expression language with JSF and JSP, interpolating the values from the fields.
 
@@ -86,6 +88,8 @@ Hit save, and you will notice our page now shows the new template with our movie
 ```typescript
 styleUrls: ['styles/movies.css']
 ```
+<br/><br/>
+**Intro To Directives**
 
 That should look a little better. But we probably want to add a few more movies. For now, let's statically add an array in ``app.component.ts``. Place it below the AppComponent class for now.
 
