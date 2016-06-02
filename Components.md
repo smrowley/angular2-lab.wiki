@@ -64,3 +64,17 @@ constructor() {
     };
   }
 ```
+
+To display our movie, we could add markup to the component's template attribute, but it would be cleaner to include a separate template file. I provided one for you: ``templates/movie.html``. Inspect this file, and you will see simple html markup. However, you may notice a couple sets of double curly brackets with the properties from our component. These work like expression language with JSF and JSP, interpolating the values from the fields.
+
+Let's go ahead and use this template with our component. Replace the template attribute with the following:
+
+```typescript
+templateUrl: 'templates/movie.html'
+```
+
+Hit save, and you will notice our page now shows the new template with our movie. However, it looks a little ugly. Let's add some style by including a style sheet I prepared. Add the following attribute to the component:
+
+```typescript
+styleUrls: ['styles/movies.css']
+```
