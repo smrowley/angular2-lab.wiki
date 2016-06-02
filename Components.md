@@ -31,6 +31,8 @@ template: `<h1>Movie Database</h1>
   <h3>I love popcorn</h3>`
 ```
 
+**Object Oriented Approach**
+
 Let's add a new model object to store details about a movie. We'll create a new file in app/model called ``movie.ts``, and populate it with the following TS code to create a new Movie class.
 
 ```typescript
