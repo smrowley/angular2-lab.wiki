@@ -14,6 +14,9 @@ https://angular.io/docs/ts/latest/guide/cheatsheet.html
 A useful style guide for appropriate patterns when developing with Angular 2.<br/>
 https://angular.io/docs/ts/latest/guide/style-guide.html
 
+Demos of Angular 2 websites.<br/>
+http://builtwithangular2.com/
+
 <br/><br/>
 **Bootstrap**
 
