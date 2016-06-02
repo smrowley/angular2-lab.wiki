@@ -88,7 +88,7 @@ var MOVIES: Movie[] = [
   {id: 3, name: 'The Good, The Bad And The Ugly', year: 1966, desc: 'Clint Eastwood. Wild West. Epic duel.'},
   {id: 4, name: 'The Notebook', year: 2004, desc: 'For when you did something wrong.'},
   {id: 5, name: 'The Shawshank Redemption', year: 1994, desc: 'Same old sh*t, different day.'},
-  {id: 6, name: 'Iron Man', year: 2008, desc: 'A genius, billionaire, playboy, philanthropist with a bad ass suit.'},
+  {id: 6, name: 'Iron Man', year: 2008, desc: 'A genius, billionaire, playboy, philanthropist with a bad a** suit.'},
   {id: 7, name: 'Star Wars', year: 1977, desc: 'Space... and lightsabers!'}
 ];
 ```
@@ -108,3 +108,7 @@ Now that we have our movies object array, let's go to the ``movies.html`` templa
 ```html
 *ngFor="let movie of movies"
 ```
+
+The ``ngFor`` attribute is an Angular directive that will iterate over an array or list, and create an element for each instance. The ``*``, asterisk leading the attribute tells Angular that you want to include all children of the defined element as part of a master template to replicate.
+
+You'll see the value passed to ``ngFor`` is basically a for each loop. ``let`` is a reserved keyword in ES6 and TypeScript that is similar to ``var``. The main difference is that ``var`` has a global scope, even if it is defined within a loop. We only want to use the movie variable in our loop, so we use ``let`` instead.
