@@ -99,7 +99,7 @@ Now, we want a field in the component to reference our array. We can define it w
 public movies = MOVIES;
 ```
 
-Note: You'll notice the ``public`` access modifier for movies. You can also use ``private``, and ``protected``. I tested using the ``private`` modifier, and it still seems to be accessible by the template. I'm not sure if this is by design, or a bug.
+<div style="background-color: #F5E187">Note: You'll notice the ``public`` access modifier for movies. You can also use ``private``, and ``protected``. I tested using the ``private`` modifier, and it still seems to be accessible by the template. I'm not sure if this is by design, or a bug.</div>
 
 Let's also remove the ``movie:Movie`` variable, and it's assignment in the constructor.
 
