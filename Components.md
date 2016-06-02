@@ -78,3 +78,33 @@ Hit save, and you will notice our page now shows the new template with our movie
 ```typescript
 styleUrls: ['styles/movies.css']
 ```
+
+That should look a little better. But we probably want to add a few more movies. For now, let's statically add an array in ``app.component.ts``. Place it below the AppComponent class for now.
+
+```typescript
+var MOVIES: Movie[] = [
+  {id: 1, name: 'Back To The Future', year: 1985, desc: 'Great Scott!!!'},
+  {id: 2, name: 'The Martian', year: 2015, desc: 'A movie about a space pirate.'},
+  {id: 3, name: 'The Good, The Bad And The Ugly', year: 1966, desc: 'Clint Eastwood. Wild West. Epic duel.'},
+  {id: 4, name: 'The Notebook', year: 2004, desc: 'For when you did something wrong.'},
+  {id: 5, name: 'The Shawshank Redemption', year: 1994, desc: 'Same old sh*t, different day.'},
+  {id: 6, name: 'Iron Man', year: 2008, desc: 'A genius, billionaire, playboy, philanthropist with a bad ass suit.'},
+  {id: 7, name: 'Star Wars', year: 1977, desc: 'Space... and lightsabers!'}
+];
+```
+
+Now, we want a field in the component to reference our array. We can define it with ``movie: Movie[];``, but it isn't necessary. Instead we can use the following snippet. Typescript is smart enough to infer the type from the assign value.
+
+```typescript
+public movies = MOVIES;
+```
+
+Note: You'll notice the ``public`` access modifier for movies. You can also use ``private``, and ``protected``. I tested using the ``private`` modifier, and it still seems to be accessible by the template. I'm not sure if this is by design, or a bug.
+
+Let's also remove the ``movie:Movie`` variable, and it's assignment in the constructor.
+
+Now that we have our movies object array, let's go to the ``movies.html`` template. We'll need a way to iterate through the movies and create and ``<li>`` element for each one. This can be done with the ``nfFor`` attribute. Add the following attribute to the ``<li>`` element:
+
+```html
+*ngFor="let movie of movies"
+```
