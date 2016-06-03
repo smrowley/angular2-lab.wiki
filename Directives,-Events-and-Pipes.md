@@ -103,13 +103,13 @@ The left side of the arrow is parameter definition of our anonymous function. Th
 <br/>
 **Events**
 
-We have our pipe class created, so now we want to use it. First, let's add some functionality to the search box. Go to the ``<input>`` element, and add an attribute called ``#movieSearch``. This is basically a shortcut that Angular provides for giving the element the id of movieSearch. Now we want the search button to do something with the input value. We'll need to define an event for this. We'll add an attribute to the button like so:
+We have our pipe class created, so now we want to use it. Go back to the template, ``movie.html``. First, let's add some functionality to the search box. Go to the ``<input>`` element, and add an attribute called ``#movieSearch``. This is basically a shortcut that Angular provides for giving the element the id of movieSearch. Now we want the search button to do something with the input value. We'll need to define an event for this. We'll add an attribute to the button like so:
 
 ```html
 (click)="searchMovie(movieSearch.value)"
 ```
 
-This may look a little funky at first. Angular allows you to handle events by defining them as attributes with a parenthesis. Think of the DOM events but without the "on", eg. onclick, onkeyup, onmouseover. This syntax allows us to invoke a function on the component from our markup. You'll see that we are calling the searchMovie function, and passing the input element's value.
+This may look a little funky at first. Angular allows you to handle events by defining them as attributes by using a parenthesis. Think of the DOM events but without the "on", eg. onclick, onkeyup, onmouseover. This syntax allows us to invoke a function on the component from our markup. You'll see that we are calling a searchMovie function, and passing the input element's value.
 
 Now we need to go back to our component at ``app.component.ts`` and add the function for the event. Let's create a property of the function called searchValue, which will be initialized to an empty string.
 
@@ -125,3 +125,47 @@ searchMovie(searchValue: string) {
   }
 ```
 
+Go back to the template, specifically to the ``*ngFor`` directive on our ``<li>`` element. We will change it to use our pipe, like this:
+
+```html
+*ngFor="let movie of movies|searchFilter:searchValue"
+```
+
+Basically, we are piping the movies array to our ``searchFilter`` pipe that we defined. We are also passing our component's ``searchValue`` property as a parameter.
+
+Save everything and see what you get.
+
+Loading...
+
+Something went wrong. Our component doesn't understand what ``searchFilter`` is, so we need to include it somehow. Go back to the component class and let's import the pipe.
+
+```typescript
+import {SearchPipe} from './search.pipe';
+```
+
+We also need to specify it as part of our component. In the @Component annotation, add the following attribute:
+
+```typescript
+pipes: [SearchPipe]
+```
+
+This attribute takes an array of pipes, so you can specify as many as you want.
+
+Up to this point, we've used one-way data binding with our curly brackets in the template. What this means is if the properties of the component change, they will also be reflected real-time in our markup. But let's say we want two way data binding on our ``<input>`` element so that we can update our search real-time. We can do this with a couple of attributes on the ``<input>`` element.
+
+```html
+[value]="searchValue"
+(input)="searchValue=$event.target.value"
+```
+
+The first attribute is defined with square brackets. This is an Angular shortcut for referencing a DOM attribute of an element. In this case, we are saying that we want the ``input.value`` to be the same as searchValue property of the component.
+
+The second attribute is a special event for typing input on the input box. This event is triggered whenever the input value changes. We are saying that we want searchValue to equal the value from the event target (input box).
+
+If you hit save, you will now see that typing a movie name in the search box will update results real time. But remembering both of those attributes can be a pain, so Angular has yet another shortcut, using ``ngModel``. You can replace the two attributes with the following:
+
+```html
+[(ngModel)]="searchValue"
+```
+
+``ngModel`` is a special reserved word for binding form controls to a domain model. You can also use ``ngControl`` for binding radio buttons and check boxes.
