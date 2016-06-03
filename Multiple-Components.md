@@ -6,7 +6,7 @@ First, let's add a click event for selecting a movie. Go to the ``templates/movi
 (click)="onSelectMovie(movie)"
 ```
 
-Now, let's go back to ``app.component.ts`` and add the onSelectMovie function. We'll repurpose the ``movie`` property and call it selectedMovie. Let's remove the constructor since we don't want a movie preselected. And now we'll add the onSelectMovie function:
+Now, let's go back to ``app.component.ts`` and add the onSelectMovie function. We'll repurpose the ``movie`` property and call it selectedMovie. Let's remove the movie assignment from the constructor since we don't want a movie preselected. And now we'll add the onSelectMovie function:
 
 ```typescript
 onSelectMovie(selectedMovie: Movie) {
