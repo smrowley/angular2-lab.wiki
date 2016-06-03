@@ -18,7 +18,7 @@ Now, we want a field in the component to reference our array. We can define it w
 public movies = MOVIES;
 ```
 
-> Note: You'll notice the ``public`` access modifier for movies. You can also use ``private``, and ``protected``. I tested using the ``private`` modifier, and it still seems to be accessible by the template. I'm not sure if this is by design, or a bug.
+> Note: You'll notice the ``public`` access modifier for movies. You can also use ``private``, and ``protected``. These modifiers don't exist in Javascript, so they can only be enforced in Typescript code.
 
 <br/><br/>
 **Directives**
