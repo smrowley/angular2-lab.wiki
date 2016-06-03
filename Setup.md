@@ -34,7 +34,7 @@ https://atom.io/
 
 Once installed, run the following command to install the atom-typescript plugin:
 ```
-sudo apm install atom-typescript
+apm install atom-typescript
 ```
 
 Alternatively, you can install Visual Studio Code, which is an open source editor from Microsoft. It has built in support for TypeScript.<br/>
