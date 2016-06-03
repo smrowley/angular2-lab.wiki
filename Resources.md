@@ -5,6 +5,9 @@ A compiled list of resources to use for Angular 2 development:
 Documentation for syntax and setup.<br/>
 https://www.typescriptlang.org/docs/tutorial.html
 
+Details about tsconfig.json for the Typescript transpiler.
+https://github.com/TypeStrong/atom-typescript/blob/master/docs/tsconfig.md
+
 <br/><br/>
 **Angular 2**
 
@@ -19,9 +22,6 @@ http://builtwithangular2.com/
 
 <br/><br/>
 **Atom**
-
-Details about tsconfig.json for atom-typescript plugin.
-https://github.com/TypeStrong/atom-typescript/blob/master/docs/tsconfig.md
 
 Editor cheat sheet.
 http://sweetme.at/2014/03/10/atom-editor-cheat-sheet/
