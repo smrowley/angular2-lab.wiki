@@ -149,7 +149,10 @@ We also need to specify it as part of our component. In the @Component annotatio
 pipes: [SearchPipe]
 ```
 
-This attribute takes an array of pipes, so you can specify as many as you want.
+This attribute takes an array of pipes, so you can specify as many as you want. Save your changes, and the search feature should be working pretty well now.
+
+<br/>
+**Data Binding**
 
 Up to this point, we've used one-way data binding with our curly brackets in the template. What this means is if the properties of the component change, they will also be reflected real-time in our markup. But let's say we want two way data binding on our ``<input>`` element so that we can update our search real-time. We can do this with a couple of attributes on the ``<input>`` element.
 
