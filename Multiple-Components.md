@@ -34,18 +34,19 @@ export class MovieDetailComponent {
 Now we'll created the ``detail.html`` template under the templates directory. Add the following:
 
 ```html
-<div *ngIf="movie">
+<div *ngIf="movie" class="movielist moviedetail">
     <h2>{{movie.name}} <span class="year">{{movie.year}}</span> details!</h2>
     <div>
       <label>id: </label>{{movie.id}}<br/>
       <label>rating: </label>{{movie.rating}}<br/>
       <label>genre: </label>{{movie.genre}}<br/>
       <label>description: </label>{{movie.desc}}<br/>
+      <br/>
     </div>
   </div>
 ```
 
-You can see the ``<div>`` element has a structural directive, which will only show the div if movie exists. Now we need to add the movie property to the component. Import the Movie class, and add a property.
+You can see the ``<div>`` element has a structural directive, ``*ngIf``, which will only show the div if movie exists. Now we need to add the movie property to the component. Import the Movie class, and add a property.
 
 ```typescript
 import {Movie} from './model/movie';
