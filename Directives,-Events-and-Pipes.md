@@ -109,7 +109,7 @@ We have our pipe class created, so now we want to use it. Go back to the templat
 (click)="onSearchMovie(movieSearch.value)"
 ```
 
-This may look a little funky at first. Angular allows you to handle events by defining them as attributes by using a parenthesis. Think of the DOM events but without the "on", eg. onclick, onkeyup, onmouseover. This syntax allows us to invoke a function on the component from our markup. You'll see that we are calling a searchMovie function, and passing the input element's value.
+This may look a little funky at first. Angular allows you to handle events by defining them as attributes by using a parenthesis. Think of the DOM events but without the "on", eg. onclick, onkeyup, onmouseover ([DOM Events](http://www.w3schools.com/jsref/dom_obj_event.asp)). This syntax allows us to invoke a function on the component from our markup. You'll see that we are calling a searchMovie function, and passing the input element's value.
 
 Now we need to go back to our component at ``app.component.ts`` and add the function for the event. Let's create a property of the function called searchValue, which will be initialized to an empty string.
 
