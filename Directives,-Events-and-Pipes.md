@@ -106,7 +106,7 @@ The left side of the arrow is parameter definition of our anonymous function. Th
 We have our pipe class created, so now we want to use it. Go back to the template, ``movie.html``. First, let's add some functionality to the search box. Go to the ``<input>`` element, and add an attribute called ``#movieSearch``. This is basically a shortcut that Angular provides for giving the element the id of movieSearch. Now we want the search button to do something with the input value. We'll need to define an event for this. We'll add an attribute to the button like so:
 
 ```html
-(click)="searchMovie(movieSearch.value)"
+(click)="onSearchMovie(movieSearch.value)"
 ```
 
 This may look a little funky at first. Angular allows you to handle events by defining them as attributes by using a parenthesis. Think of the DOM events but without the "on", eg. onclick, onkeyup, onmouseover. This syntax allows us to invoke a function on the component from our markup. You'll see that we are calling a searchMovie function, and passing the input element's value.
@@ -120,7 +120,7 @@ searchValue: string = '';
 And now we create a function that the event will invoke.
 
 ```typescript
-searchMovie(searchValue: string) {
+onSearchMovie(searchValue: string) {
     this.searchValue = searchValue;
   }
 ```
