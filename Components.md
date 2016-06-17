@@ -46,7 +46,7 @@ export class Movie {
 }
 ```
 
-You can see that we have three fields defined that each have a type. Now let's use the new Movie class. Go back to ``app.component.js``, and let's add a field to the component class to store an instance of Movie:
+You can see that we have three fields defined that each have a type. Now let's use the new Movie class. Go back to ``app.component.ts``, and let's add a field to the component class to store an instance of Movie:
 
 ```typescript
 movie: Movie;
